@@ -1,0 +1,9 @@
+category,reason,sample_id,status
+factual,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0001,PASS
+numerical,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0007,PASS
+numerical,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0008,PASS
+procedural,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0014,PASS
+procedural,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0015,PASS
+multi-hop,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0021,PASS
+multi-hop,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0022,PASS
+multi-hop,"Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",QA_0024,PASS

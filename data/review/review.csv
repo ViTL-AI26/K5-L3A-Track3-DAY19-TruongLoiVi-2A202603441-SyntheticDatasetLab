@@ -1,0 +1,3 @@
+category,reason,sample_id,status
+numerical,Có claim ngoài phạm vi tài liệu nguồn nhưng không có lỗi xác định khác.,QA_0006,UNCERTAIN
+procedural,Có claim ngoài phạm vi tài liệu nguồn nhưng không có lỗi xác định khác.,QA_0013,UNCERTAIN

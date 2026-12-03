@@ -1,0 +1,16 @@
+category,reason,sample_id,status
+factual,Giá trị mâu thuẫn tài liệu nguồn: violation.phone_consequence.,QA_0002,FAIL
+factual,Thiếu evidence hỗ trợ: violation.phone_consequence.,QA_0003,FAIL
+factual,Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.,QA_0004,FAIL
+factual,Giá trị mâu thuẫn tài liệu nguồn: violation.phone_consequence.,QA_0005,FAIL
+numerical,Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd.,QA_0009,FAIL
+numerical,Thiếu evidence hỗ trợ: retake.fee_vnd.,QA_0010,FAIL
+procedural,Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.,QA_0011,FAIL
+procedural,Giá trị mâu thuẫn tài liệu nguồn: procedure.arrival_minutes.,QA_0012,FAIL
+conditional,Answer không nêu đủ nội dung bắt buộc: no active.; Giá trị mâu thuẫn tài liệu nguồn: eligibility.minimum_credits.,QA_0016,FAIL
+conditional,Answer không nêu đủ nội dung bắt buộc: no active.,QA_0017,FAIL
+conditional,Answer không nêu đủ nội dung bắt buộc: no active.; Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.,QA_0018,FAIL
+conditional,Answer không nêu đủ nội dung bắt buộc: no active.; Giá trị mâu thuẫn tài liệu nguồn: eligibility.minimum_credits.,QA_0019,FAIL
+conditional,Answer không nêu đủ nội dung bắt buộc: no active.,QA_0020,FAIL
+multi-hop,Giá trị mâu thuẫn tài liệu nguồn: registration.closes.,QA_0023,FAIL
+multi-hop,Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.,QA_0025,FAIL

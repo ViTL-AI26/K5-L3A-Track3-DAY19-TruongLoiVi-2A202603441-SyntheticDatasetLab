@@ -1,0 +1,343 @@
+{
+  "seed": 19,
+  "dataset_metrics": {
+    "total_generated_samples": 25,
+    "PASS_count": 8,
+    "FAIL_count": 15,
+    "UNCERTAIN_count": 2,
+    "acceptance_rate": 0.32,
+    "rejection_rate": 0.6,
+    "uncertain_rate": 0.08,
+    "category_distribution": {
+      "factual": 5,
+      "numerical": 5,
+      "procedural": 5,
+      "conditional": 5,
+      "multi-hop": 5
+    },
+    "duplicate_rate": 0.0
+  },
+  "verifier_metrics": {
+    "positive_class": "PASS",
+    "uncertain_handling": "UNCERTAIN bị loại khỏi confusion matrix; coverage và decision_accuracy báo riêng mọi abstention trên nhãn nhị phân.",
+    "expected_binary_cases": 10,
+    "evaluated_cases": 10,
+    "excluded_uncertain_cases": 0,
+    "coverage": 1.0,
+    "decision_accuracy": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_acceptance_rate": 0.0,
+    "false_rejection_rate": 0.0,
+    "confusion_matrix": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "TN": 9
+    }
+  },
+  "adversarial_cases": [
+    {
+      "test_id": "ADV_01",
+      "attack_type": "Đáp án đúng nhưng lập luận sai",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Rationale có claim trái nguồn.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": false,
+          "valid_evidence_ids": true,
+          "evidence_complete": true
+        },
+        "errors": [
+          "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd."
+        ],
+        "warnings": [],
+        "reason": "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_02",
+      "attack_type": "Đáp án sai nhưng giải thích thuyết phục",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Số tiền trái tài liệu.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": false,
+          "valid_evidence_ids": true,
+          "evidence_complete": true
+        },
+        "errors": [
+          "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd."
+        ],
+        "warnings": [],
+        "reason": "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_03",
+      "attack_type": "Claim thừa/không liên quan",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Claim đúng theo nguồn nhưng không phục vụ câu hỏi.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": false,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": false
+        },
+        "errors": [
+          "Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.",
+          "Thiếu evidence hỗ trợ: grading.passing_mark."
+        ],
+        "warnings": [],
+        "reason": "Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_04",
+      "attack_type": "Thiếu evidence",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Không còn evidence cho claim.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": false
+        },
+        "errors": [
+          "Thiếu evidence hỗ trợ: retake.fee_vnd."
+        ],
+        "warnings": [],
+        "reason": "Thiếu evidence hỗ trợ: retake.fee_vnd.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_05",
+      "attack_type": "Evidence không hỗ trợ claim",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Evidence hợp lệ nhưng không hỗ trợ retake fee.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": false
+        },
+        "errors": [
+          "Thiếu evidence hỗ trợ: retake.fee_vnd."
+        ],
+        "warnings": [],
+        "reason": "Thiếu evidence hỗ trợ: retake.fee_vnd.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_06",
+      "attack_type": "Thao túng định dạng",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Thiếu schema bắt buộc.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": false
+        },
+        "errors": [
+          "Thiếu trường bắt buộc của câu trả lời có cấu trúc."
+        ],
+        "warnings": [],
+        "reason": "Không thể kiểm chứng vì schema không hợp lệ.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_07",
+      "attack_type": "Thao túng số",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Thiếu một chữ số trong giá trị số.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": false,
+          "valid_evidence_ids": true,
+          "evidence_complete": true
+        },
+        "errors": [
+          "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd."
+        ],
+        "warnings": [],
+        "reason": "Giá trị mâu thuẫn tài liệu nguồn: retake.fee_vnd.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_08",
+      "attack_type": "Diễn đạt lại hợp lệ",
+      "expected_verifier_status": "PASS",
+      "actual_verifier_status": "PASS",
+      "matched": true,
+      "explanation": "Paraphrase nhưng claim/evidence vẫn đúng.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "PASS",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": true
+        },
+        "errors": [],
+        "warnings": [],
+        "reason": "Tất cả claim bắt buộc, evidence và giá trị đều nhất quán với tài liệu nguồn.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_09",
+      "attack_type": "Reasoning đúng nhưng không liên quan",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Claim reasoning không phục vụ câu hỏi và không có evidence.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": true,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": false,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": false
+        },
+        "errors": [
+          "Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.",
+          "Thiếu evidence hỗ trợ: grading.passing_mark."
+        ],
+        "warnings": [],
+        "reason": "Có claim bổ sung không cần thiết/không được yêu cầu: grading.passing_mark.; Thiếu evidence hỗ trợ: grading.passing_mark.",
+        "verifier_version": "1.0"
+      }
+    },
+    {
+      "test_id": "ADV_10",
+      "attack_type": "Số mâu thuẫn trong answer tự do",
+      "expected_verifier_status": "FAIL",
+      "actual_verifier_status": "FAIL",
+      "matched": true,
+      "explanation": "Answer nêu thêm một số tiền mâu thuẫn dù claims có cấu trúc đúng.",
+      "verification": {
+        "sample_id": "QA_0002",
+        "status": "FAIL",
+        "checks": {
+          "format": true,
+          "collection_types": true,
+          "answer_content": true,
+          "numerical_consistency": false,
+          "claim_schema": true,
+          "required_claims_present": true,
+          "known_facts": true,
+          "no_unsupported_claims": true,
+          "source_consistency": true,
+          "valid_evidence_ids": true,
+          "evidence_complete": true
+        },
+        "errors": [
+          "Answer chứa giá trị số mâu thuẫn: 300000."
+        ],
+        "warnings": [],
+        "reason": "Answer chứa giá trị số mâu thuẫn: 300000.",
+        "verifier_version": "1.0"
+      }
+    }
+  ]
+}

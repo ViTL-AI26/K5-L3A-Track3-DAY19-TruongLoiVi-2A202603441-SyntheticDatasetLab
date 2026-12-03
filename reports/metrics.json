@@ -1,0 +1,40 @@
+{
+  "dataset_metrics": {
+    "total_generated_samples": 25,
+    "PASS_count": 8,
+    "FAIL_count": 15,
+    "UNCERTAIN_count": 2,
+    "acceptance_rate": 0.32,
+    "rejection_rate": 0.6,
+    "uncertain_rate": 0.08,
+    "category_distribution": {
+      "factual": 5,
+      "numerical": 5,
+      "procedural": 5,
+      "conditional": 5,
+      "multi-hop": 5
+    },
+    "duplicate_rate": 0.0
+  },
+  "verifier_metrics": {
+    "positive_class": "PASS",
+    "uncertain_handling": "UNCERTAIN bị loại khỏi confusion matrix; coverage và decision_accuracy báo riêng mọi abstention trên nhãn nhị phân.",
+    "expected_binary_cases": 10,
+    "evaluated_cases": 10,
+    "excluded_uncertain_cases": 0,
+    "coverage": 1.0,
+    "decision_accuracy": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_acceptance_rate": 0.0,
+    "false_rejection_rate": 0.0,
+    "confusion_matrix": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "TN": 9
+    }
+  }
+}

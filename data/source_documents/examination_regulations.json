@@ -1,0 +1,25 @@
+[
+  {
+    "document_id": "REG-2026-01", "title": "Fictional Examination Registration Regulations", "version": "2026.1", "source_reference": "Synthetic Dataset Lab / fictional policy source", "sections": [
+      {"section_id": "registration", "content": "Registration opens on 2026-04-01 and closes on 2026-04-15. Students must submit the examination registration form before the closing date.", "facts": [{"id": "registration.opens", "value": "2026-04-01", "type": "date"}, {"id": "registration.closes", "value": "2026-04-15", "type": "date"}]},
+      {"section_id": "eligibility", "content": "A student is eligible only after completing at least 12 credits and having no active disciplinary hold.", "facts": [{"id": "eligibility.minimum_credits", "value": 12, "type": "number"}, {"id": "eligibility.no_active_hold", "value": true, "type": "boolean"}]}
+    ]
+  },
+  {
+    "document_id": "PROC-2026-02", "title": "Fictional Examination Procedures", "version": "2026.1", "source_reference": "Synthetic Dataset Lab / fictional policy source", "sections": [
+      {"section_id": "arrival", "content": "Candidates must arrive at the examination room 30 minutes before the scheduled start and present their student identification card.", "facts": [{"id": "procedure.arrival_minutes", "value": 30, "type": "number"}, {"id": "procedure.id_required", "value": true, "type": "boolean"}]},
+      {"section_id": "schedule", "content": "The regular examination session starts at 09:00.", "facts": [{"id": "schedule.regular_start", "value": "09:00", "type": "time"}]}
+    ]
+  },
+  {
+    "document_id": "RET-2026-03", "title": "Fictional Retake and Grading Policy", "version": "2026.1", "source_reference": "Synthetic Dataset Lab / fictional policy source", "sections": [
+      {"section_id": "retake", "content": "An eligible student may take at most 2 retake attempts. Each retake attempt costs 250000 VND.", "facts": [{"id": "retake.maximum_attempts", "value": 2, "type": "number"}, {"id": "retake.fee_vnd", "value": 250000, "type": "number"}]},
+      {"section_id": "grading", "content": "The passing mark is 50 points out of 100.", "facts": [{"id": "grading.passing_mark", "value": 50, "type": "number"}]}
+    ]
+  },
+  {
+    "document_id": "VIO-2026-04", "title": "Fictional Examination Conduct Policy", "version": "2026.1", "source_reference": "Synthetic Dataset Lab / fictional policy source", "sections": [
+      {"section_id": "devices", "content": "Using an unauthorized phone during an examination results in a written warning and incident report.", "facts": [{"id": "violation.phone_consequence", "value": "written warning and incident report", "type": "text"}]}
+    ]
+  }
+]
